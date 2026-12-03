@@ -101,8 +101,8 @@ flowchart LR
 ```
 ----
 1. INTRODUCTION
-   - [Spring Boot Overview](./Introduction/intro.md)
-   - [Developing First Spring Boot Application](./Introduction/first.md)
+   - [Spring Boot Overview and First Application](./Introduction/intro.md)
+
 2. DEVELOPING WITH SPRING BOOT
    - [Build Systems](./Developing/build.md)
    - [Structuring your Code](./Developing/struct.md)
