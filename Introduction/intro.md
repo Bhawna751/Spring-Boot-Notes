@@ -1,6 +1,6 @@
-## SPRING BOOT OVERVIEW
-
-Spring Boot helps you to create stand-alone, production-grade Spring-based applications that you can run. 
+<details>
+    <summary>SPRING BOOT OVERVIEW</summary>
+    Spring Boot helps you to create stand-alone, production-grade Spring-based applications that you can run. 
 
 - Why Spring Boot
     - While working with Spring Framework, you might have noticed the following points:
@@ -18,3 +18,6 @@ Spring Boot helps you to create stand-alone, production-grade Spring-based appli
 - **DRAWBACKS:**
     - Converting existing Spring framework app into Spring Boot is time consuming.
 - [Spring Initializer](https://start.spring.io/)
+</details>
+
+
