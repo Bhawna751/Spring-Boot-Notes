@@ -20,6 +20,30 @@
 - [Spring Initializer](https://start.spring.io/)
 </details>
 
+
+<details>
+    <summary>Introduction to Spring IoC Containers and Beans</summary>
+
+**IoC:** core design principle where the control of creating, configuring, and managing application objects (beans) is transferred from your code to spring framework.
+
+- DI: specialized form of IoC, objects define their dependencies only through constructor arguments, arguments to a factory method, or properties that are set on the object instance after it is constructed or returned form a factory method.
+    
+</details>
+
+
+<details>
+    <summary>Beans and Context</summary>
+
+- The `org.springframework.beans` and `org.springframework.context` packages are the basis for spring framework's IoC container.
+- the `BeanFactory` interface provides an advanced config mechanism, managing any type of object.
+- `ApplicationContext` is a sub-interface of `BeanFactory`:
+      - easier integration with spring's AOP features
+      - message resource handling
+      - event publication
+      - application layer specific contexts such as `WebApplicationContext` for use in applications.
+</details>
+
+
 <details>
     <summary>First Spring Boot Application</summary>
 
