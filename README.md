@@ -101,7 +101,7 @@ flowchart LR
 ```
 ----
 1. INTRODUCTION
-   - [Spring Boot Overview and First Application](./Introduction/intro.md)
+   - [Spring Boot Overview and First Application](<./Introduction and Tutorials/intro.md>)
 
 2. DEVELOPING WITH SPRING BOOT
    - [Build Systems](./Developing/build.md)
