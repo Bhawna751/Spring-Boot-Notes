@@ -102,7 +102,7 @@ flowchart LR
 ----
 1. INTRODUCTION
    - [Spring Boot Overview and First Application](<./Introduction-Tutorials/intro.md>)
-
+    - [Creating an Executable jar](<./jar.md>)
 2. DEVELOPING WITH SPRING BOOT
    - [Build Systems](./Developing/build.md)
    - [Structuring your Code](./Developing/struct.md)
