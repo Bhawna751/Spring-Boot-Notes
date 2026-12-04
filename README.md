@@ -118,8 +118,6 @@ flowchart LR
    - [Environment Specific properties file](./Properties/env.md)
    - [Using YAML insteand of properties](./Properties/yaml.md)
 6. Upgrading Spring Boot:
-   - [Upgrading from 1.x](./upgrade/up.md#version-1.x)
-   - [Upgrading from 2.x](./upgrade/up.md#version-2.x)
    - [Upgrading from 3.x](./upgrade/up.md#version-3.x)
    - [Upgrading to new feature relase](./upgrade/up.md#new-feature)
    - [Upgrading the Spring Boot CLI](./upgrade/up.md#cli)
